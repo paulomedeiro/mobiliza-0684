@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --sidebar-bg: #0D1117;
+  --sidebar-text: #C9D1D9;
+  --sidebar-active: #22C55E;
+  --primary: #16A34A;
+  --primary-hover: #15803D;
+  --danger: #DC2626;
+  --bg: #F4F6F8;
+  --surface: #FFFFFF;
+  --border: #E5E7EB;
+  --text: #111827;
+  --text-muted: #6B7280;
+}
+
+* {
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+}
+
+/* Leaflet fix */
+.leaflet-container {
+  z-index: 1;
+}
